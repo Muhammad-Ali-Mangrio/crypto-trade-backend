@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments & OS files
+.env
+.venv
+env/
+venv/
+ENV/
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore massive parquet files & CSVs
+*.parquet
+*.csv
+datasets/
+data/
+
+# Machine Learning Models & large checkpoints
+*.h5
+*.keras
+*.pkl
+*.npz
+models/
+calibration_models/
+calibration_dumps/
