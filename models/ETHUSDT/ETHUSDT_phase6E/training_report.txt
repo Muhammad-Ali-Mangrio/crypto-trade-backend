@@ -1,0 +1,8 @@
+Phase-6E ETHUSDT Report
+CFG: {'SEQ_LEN': 64, 'BATCH': 12, 'UNITS1': 80, 'UNITS2': 40, 'EPOCHS': 50, 'LR': 0.0001}
+Samples: total=8480, train=7208, val=1272
+1h: RMSE=0.564175, ACC=0.6863
+6h: RMSE=0.814186, ACC=0.8420
+12h: RMSE=0.994922, ACC=0.8978
+24h: RMSE=0.892560, ACC=0.9277
+Model saved (h5): models\ETHUSDT\ETHUSDT_phase6E\best_model.h5

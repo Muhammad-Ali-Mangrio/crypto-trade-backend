@@ -1,0 +1,8 @@
+Phase6E evaluation report — BTCUSDT
+Model file: models\BTCUSDT\BTCUSDT_phase6E\best_model.h5
+
+TRAINING SPLIT RESULTS:
+Horizon 1: RMSE = 0.374247, ACC = 0.692610
+Horizon 2: RMSE = 0.580376, ACC = 0.847484
+Horizon 3: RMSE = 0.688495, ACC = 0.874214
+Horizon 4: RMSE = 0.648439, ACC = 0.940252

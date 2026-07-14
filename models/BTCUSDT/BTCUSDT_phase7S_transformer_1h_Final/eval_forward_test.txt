@@ -1,0 +1,4 @@
+Phase7S evaluation — BTCUSDT
+Model: models\BTCUSDT\BTCUSDT_phase7S_transformer_1h_Final\best_model.h5
+TEST ACC: 0.515000
+TEST pos_rate: 0.587400

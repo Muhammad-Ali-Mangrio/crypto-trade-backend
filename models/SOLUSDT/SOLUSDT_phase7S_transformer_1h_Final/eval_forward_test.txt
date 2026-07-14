@@ -1,0 +1,4 @@
+Phase7S evaluation — SOLUSDT
+Model: models\SOLUSDT\SOLUSDT_phase7S_transformer_1h_Final\best_model.h5
+TEST ACC: 0.675400
+TEST pos_rate: 0.552400

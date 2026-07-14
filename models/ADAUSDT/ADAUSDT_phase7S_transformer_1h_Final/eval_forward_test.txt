@@ -1,0 +1,4 @@
+Phase7S evaluation — ADAUSDT
+Model: models\ADAUSDT\ADAUSDT_phase7S_transformer_1h_Final\best_model.h5
+TEST ACC: 0.634400
+TEST pos_rate: 0.538800

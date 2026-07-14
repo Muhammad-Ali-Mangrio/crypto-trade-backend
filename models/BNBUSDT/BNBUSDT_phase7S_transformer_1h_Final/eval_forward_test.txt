@@ -1,0 +1,4 @@
+Phase7S evaluation — BNBUSDT
+Model: models\BNBUSDT\BNBUSDT_phase7S_transformer_1h_Final\best_model.h5
+TEST ACC: 0.535400
+TEST pos_rate: 0.123600

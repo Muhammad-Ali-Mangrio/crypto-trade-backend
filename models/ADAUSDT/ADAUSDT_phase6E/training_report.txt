@@ -1,0 +1,8 @@
+Phase-6E ADAUSDT Report
+CFG: {'SEQ_LEN': 64, 'BATCH': 8, 'UNITS1': 96, 'UNITS2': 48, 'EPOCHS': 60, 'LR': 0.0002}
+Samples: total=8480, train=7208, val=1272
+1h: RMSE=0.629832, ACC=0.6910
+6h: RMSE=0.866922, ACC=0.8145
+12h: RMSE=1.010409, ACC=0.8978
+24h: RMSE=1.110614, ACC=0.9253
+Model saved (h5): models\ADAUSDT\ADAUSDT_phase6E\best_model.h5

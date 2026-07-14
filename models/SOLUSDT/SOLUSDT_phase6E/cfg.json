@@ -1,0 +1,8 @@
+{
+  "SEQ_LEN": 64,
+  "BATCH": 12,
+  "UNITS1": 96,
+  "UNITS2": 48,
+  "EPOCHS": 55,
+  "LR": 0.00015
+}

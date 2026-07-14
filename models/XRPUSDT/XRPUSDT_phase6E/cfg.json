@@ -1,0 +1,1 @@
+{"SEQ_LEN": 56, "BATCH": 20, "UNITS1": 64, "UNITS2": 32, "EPOCHS": 50, "LR": 9e-05, "PATIENCE": 8}

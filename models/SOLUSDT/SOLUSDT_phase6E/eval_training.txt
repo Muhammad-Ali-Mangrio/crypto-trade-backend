@@ -1,0 +1,8 @@
+Phase6E evaluation report — SOLUSDT
+Model file: models\SOLUSDT\SOLUSDT_phase6E\best_model.h5
+
+TRAINING SPLIT RESULTS:
+Horizon 1: RMSE = 0.705084, ACC = 0.648861
+Horizon 2: RMSE = 0.891350, ACC = 0.868028
+Horizon 3: RMSE = 1.219532, ACC = 0.864886
+Horizon 4: RMSE = 1.297766, ACC = 0.871956

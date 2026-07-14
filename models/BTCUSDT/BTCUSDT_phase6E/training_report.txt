@@ -1,0 +1,9 @@
+Phase-6E BTC Report
+CFG: {'SEQ_LEN': 64, 'BATCH': 16, 'UNITS1': 64, 'UNITS2': 32, 'EPOCHS': 45, 'LR': 0.0001}
+Samples total_seq=8480, train=7208, val=1272
+1h: RMSE=0.374247, ACC=0.6926
+6h: RMSE=0.580376, ACC=0.8475
+12h: RMSE=0.688495, ACC=0.8742
+24h: RMSE=0.648439, ACC=0.9403
+Model saved (h5): models\BTCUSDT\BTCUSDT_phase6E\best_model.h5
+Scaler & cols saved: models\BTCUSDT\BTCUSDT_phase6E\scaler_and_cols.pkl

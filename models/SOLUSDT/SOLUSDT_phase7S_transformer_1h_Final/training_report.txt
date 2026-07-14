@@ -1,0 +1,2 @@
+DOTUSDT 1h Transformer Phase7S Report
+RMSE=0.423649, ACC=0.8175

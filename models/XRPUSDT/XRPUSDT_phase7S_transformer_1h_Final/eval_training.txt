@@ -1,0 +1,4 @@
+Phase7S evaluation — XRPUSDT
+Model: models\XRPUSDT\XRPUSDT_phase7S_transformer_1h_Final\best_model.h5
+TRAIN ACC: 0.581049
+TRAIN pos_rate: 0.689898

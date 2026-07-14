@@ -1,0 +1,8 @@
+Phase6E evaluation report — SOLUSDT
+Model file: models\SOLUSDT\SOLUSDT_phase6E\best_model.h5
+
+FORWARD TEST RESULTS:
+Horizon 1: RMSE = 0.631157, ACC = 0.678800
+Horizon 2: RMSE = 0.634646, ACC = 0.903800
+Horizon 3: RMSE = 0.768561, ACC = 0.921000
+Horizon 4: RMSE = 0.793030, ACC = 0.941600

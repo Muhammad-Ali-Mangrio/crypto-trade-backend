@@ -1,0 +1,4 @@
+Phase7S evaluation — ETHUSDT
+Model: models\ETHUSDT\ETHUSDT_phase7S_transformer_1h_Final\best_model.h5
+TEST ACC: 0.693800
+TEST pos_rate: 0.542200

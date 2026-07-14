@@ -1,0 +1,17 @@
+# Core scientific stack
+pandas==1.5.3
+numpy==1.23.5
+scikit-learn==1.2.2
+matplotlib==3.7.1
+
+# Deep learning
+tensorflow==2.13.1
+protobuf>=3.20,<4
+
+# Financial/technical indicators
+ta==0.11.0
+
+# Utilities
+requests==2.28.2
+joblib==1.2.0
+python-dotenv==1.0.1

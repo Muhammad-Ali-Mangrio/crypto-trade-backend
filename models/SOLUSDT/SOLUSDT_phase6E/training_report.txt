@@ -1,0 +1,8 @@
+Phase-6E SOLUSDT Report
+CFG: {'SEQ_LEN': 64, 'BATCH': 12, 'UNITS1': 96, 'UNITS2': 48, 'EPOCHS': 55, 'LR': 0.00015}
+Samples: total=8481, train=7208, val=1273
+1h: RMSE=0.705084, ACC=0.6489
+6h: RMSE=0.891350, ACC=0.8680
+12h: RMSE=1.219532, ACC=0.8649
+24h: RMSE=1.297766, ACC=0.8720
+Model saved (h5): models\SOLUSDT\SOLUSDT_phase6E\best_model.h5

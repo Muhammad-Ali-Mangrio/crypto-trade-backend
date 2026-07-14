@@ -1,0 +1,8 @@
+Phase-6E DOGEUSDT Report
+CFG: {'SEQ_LEN': 72, 'BATCH': 8, 'UNITS1': 96, 'UNITS2': 48, 'EPOCHS': 60, 'LR': 0.00012}
+Samples: total_seq=8472, train=7201, val=1271
+1h: RMSE=0.664958, ACC=0.6625
+6h: RMSE=0.831854, ACC=0.8269
+12h: RMSE=1.034581, ACC=0.8725
+24h: RMSE=1.114598, ACC=0.9355
+Model saved (h5): models\DOGEUSDT\DOGEUSDT_phase6E\best_model.h5

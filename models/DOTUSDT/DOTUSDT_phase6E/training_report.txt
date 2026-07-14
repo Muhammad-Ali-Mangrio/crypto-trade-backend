@@ -1,0 +1,7 @@
+DOTUSDT Phase6 Multi Training Report
+========================================
+6h: RMSE=0.709081, DIR_ACC=0.8199
+12h: RMSE=0.732251, DIR_ACC=0.8678
+24h: RMSE=0.601650, DIR_ACC=0.9158
+
+Training Complete

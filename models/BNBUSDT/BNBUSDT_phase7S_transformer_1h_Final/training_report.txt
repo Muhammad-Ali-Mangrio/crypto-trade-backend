@@ -1,0 +1,6 @@
+===== Transformer Training Report =====
+RMSE: 0.783897
+Accuracy: 0.8213
+Confusion Matrix: [[515, 141], [87, 533]]
+Best Model (.h5): models\BNBUSDT\BNBUSDT_phase7S_transformer_1h_Final\best_model.h5
+Training Time: 908.44 sec

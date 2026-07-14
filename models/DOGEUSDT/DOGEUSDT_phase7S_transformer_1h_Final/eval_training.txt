@@ -1,0 +1,4 @@
+Phase7S evaluation — DOGEUSDT
+Model: models\DOGEUSDT\DOGEUSDT_phase7S_transformer_1h_Final\best_model.h5
+TRAIN ACC: 0.618637
+TRAIN pos_rate: 0.768990

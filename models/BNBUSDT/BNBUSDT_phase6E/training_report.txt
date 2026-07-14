@@ -1,0 +1,7 @@
+BNBUSDT Phase6E Multi LSTM — Improved Report
+============================================================
+Best Epoch (approx): 125
+
+6h: RMSE=0.007865, DIR_ACC=0.8224
+12h: RMSE=0.008740, DIR_ACC=0.9092
+24h: RMSE=0.011646, DIR_ACC=0.9593
